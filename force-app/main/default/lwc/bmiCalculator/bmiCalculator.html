@@ -1,0 +1,71 @@
+<template>
+    <div class="app">
+
+        <div class="box ">
+            <h1 class="slds-m-bottom_x-large">BMI CALCULATOR</h1>
+
+            <form>
+
+                <div class="slds-form-element">
+                    <label class="slds-form-element__label" for="text-input-id-46" title="required"
+                        style="font-weight: bold;">Hight(cm)</label>
+                    <div class="slds-form-element__control">
+                        <input type="number" id="text-input-id-46" min="0" max="300" placeholder="Enter Your Height"
+                            onchange={handleonchange} name="height" value={height} required class="slds-input" />
+                    </div>
+                </div>
+                <div class="slds-form-element">
+                    <label class="slds-form-element__label" for="text-input-id-47" title="required"
+                        style="font-weight: bold;">Weight(kg)</label>
+                    <div class="slds-form-element__control">
+                        <input type="number" id="text-input-id-47" min="0" max="300" placeholder="Enter Your Weight"
+                            onchange={handleonchange} name="weight" value={weight} required class="slds-input" />
+                    </div>
+                </div>
+
+            </form>
+            <div class="e slds-m-bottom_x-large">
+                <!-- <template lwc:if={bool}> -->
+                <button class=" button slds-button slds-button_neutral" onclick={handleonclick}>Calculate</button>
+                <!-- </template> -->
+                <!-- <template lwc:if={bool1}>
+                <button class=" button slds-button slds-button_neutral" onclick={handleonclick1}>Refresh</button>
+                </template > -->
+            </div>
+            <form class="slds-m-bottom_xx-large">
+                <template lwc:if={under}>
+                    <div class="under">
+                        <p>You are {under}</p>
+                        <p>your BMI Value is {bmivalue}</p>
+                    </div>
+                </template>
+                <template lwc:if={healthy}>
+                    <div class="healthy">
+                        <p> congratulations You are {healthy}</p>
+                        <p>your BMI Value is {bmivalue}</p>
+                    </div>
+                </template>
+                <template lwc:if={over}>
+                    <div class="over">
+                        <p>You are {over}</p>
+                        <p>your BMI Value is {bmivalue}</p>
+                    </div>
+                </template>
+                <template lwc:if={obes}>
+                    <div class="obes">
+                        <p>You are {obes}</p>
+                        <p>your BMI Value is {bmivalue}</p>
+                    </div>
+                </template>
+            </form>
+            <div class="wraper">
+                <p class="a slds-m-top_large"> Bmi ≤ 18.5 &nbsp; : &nbsp; <span> UnderWeight</span></p>
+                <p class="b"> Bmi = 18.5-25 &nbsp; : &nbsp; <span> Healthy</span> </p>
+                <p class="c"> Bmi = 25-30 &nbsp; : &nbsp; <span> OverWeight</span> </p>
+                <p class="d"> Bmi > 30 &nbsp; : &nbsp; <span> Obese</span> </p>
+
+            </div>
+        </div>
+    </div>
+
+</template>

@@ -1,0 +1,30 @@
+<template>
+    <div class="card">
+        <h1>Alarm Clock</h1>
+        <img src={alarmimg} alt="Clock Image" class={shakeIt}>
+        <h2>{currentdate}</h2>
+
+        <div class="slds-grid slds-gutters">
+            <div class="slds-col">
+                <c-alarm-clock-drop-down options={hours} label="Hour(s)" uniqueid="hour"
+                    onhandlealarmvalues={getAlarmValues}></c-alarm-clock-drop-down>
+            </div>
+            <div class="slds-col">
+                <c-alarm-clock-drop-down options={minuts} label="Minut(s)" uniqueid="min"
+                    onhandlealarmvalues={getAlarmValues}></c-alarm-clock-drop-down>
+            </div>
+            <div class="slds-col">
+                <c-alarm-clock-drop-down options={meridiem} label="AM/PM" uniqueid="meri"
+                    onhandlealarmvalues={getAlarmValues}></c-alarm-clock-drop-down>
+            </div>
+        </div>
+        <template if:false={isset}>
+            <button class="slds-button slds-button_neutral slds-button_stretch " onclick={setAlarm}
+                disabled={enabledButton}>Set Alarm</button>
+        </template>
+        <template if:true={isset}>
+            <button class="slds-button slds-button_neutral slds-button_stretch " onclick={clearAlarm}>Clear </button>
+
+        </template>
+    </div>
+</template>

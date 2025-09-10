@@ -1,0 +1,15 @@
+<template>
+    <b>child2</b><br><br>
+    {list2.name} <br>
+    {list2.occupation} <br>
+    {list2.age} <br>
+    {list2.qualification}    <br>
+    
+    <template for:each={list3} for:item="p">
+                    <tr key={p.x}>
+                        <td>{p.name}</td>
+                        <td>{p.age}</td>
+                        <td>{p.occupation}</td> 
+                    </tr>
+                </template>
+</template>

@@ -1,0 +1,56 @@
+<template>
+        <c-note-notification></c-note-notification>
+    <div class="app">
+        <div class="box boxCenter" onclick={handleModal}>
+            <div class="circle">
+                <lightning-icon class="plusCol" icon-name='utility:add' alternative-text='add' size='large'
+                    title='add'></lightning-icon>
+            </div>
+            <h2>Add a new note</h2>
+        </div>
+        
+        <template for:each={notelist} for:item="note">
+        <div key={note.Id} class="box slds-m-bottom_medium">
+
+            <header>
+                <h2>{note.Name}</h2>
+            </header>
+            <div class="notes">
+                <c-note-append-html result={note.Description__c}></c-note-append-html>
+            </div>
+            <footer class="footer">
+                <div>{note.readableDate}</div>
+                <div>
+                    <lightning-icon class="slds-m-right_medium curser" icon-name='action:edit' alternative-text='edit'
+                        size='small' title='edit' onclick={handleOnEdit} data-recordid={note.Id} >
+                    </lightning-icon>
+                    <lightning-icon class="curser" icon-name='action:delete' alternative-text='delete' size='small'
+                        title='delete' onclick={handleOnDelete} data-recordid={note.Id}></lightning-icon>
+                </div>
+            </footer>
+        </div>
+        </template>
+    </div>
+
+    <div>
+        <template if:true={showmodal}>
+            <c-note-taking-modal>
+                <h1 slot="header"> {modalName}</h1>
+                <form>
+                    <lightning-input type="text" label="Title" name="Name" value={noteRecord.Name}
+                        class="slds-m-bottom_medium" onchange={handleOnChange} placeholder="Enter your title.....">
+                    </lightning-input>
+                    <lightning-input-rich-text name="Description__c" value={noteRecord.Description__c} formats={formats}
+                        label="Description" label-visible  onchange={handleOnChange} placeholder="Write your note....">
+                    </lightning-input-rich-text>
+                </form>
+                <footer slot="footer">
+                    <button class="slds-button slds-button_neutral" onclick={onCanclemodal} aria-label="Cancel and close">Cancel</button>
+                    <button class="slds-button slds-button_brand" onclick={onSubmit} disabled={isInvalid}>{modalName}</button>
+                </footer>
+            </c-note-taking-modal>
+        </template>
+    </div>
+
+
+</template>

@@ -1,0 +1,69 @@
+.app{
+    background: #022451;
+    min-height: 100vh;
+    padding: 16px;
+
+    font-size: 16px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.box{
+    height: 300px;
+    background: #fff;
+    width: 300px;
+    border-radius: 16px;
+    margin: 12px;
+
+}
+.boxCenter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    
+}
+.circle{
+    padding: 16px;
+    border: 2px solid #022451;
+    border-radius: 50%;
+    
+}
+ h2{
+    font-size: 20px;
+    font-weight: 700;
+    
+}
+.plusCol{
+    --slds-c-icon-color-foreground-default:#022451;
+}
+header{
+    border-top-right-radius: 16px;
+    background: #0faf9f;
+    padding: 4px 16px;
+    border-top-left-radius: 16px;
+    color: white;
+}
+.notes{
+    overflow: auto;
+    height:215px;
+    padding: 4px 16px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 16px;
+    background: grey;
+    color: lightgray;
+    font-style: italic;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+h1{
+        font-size: 20px;
+    font-weight: 700;
+}
+.curser{
+    cursor: pointer;
+}

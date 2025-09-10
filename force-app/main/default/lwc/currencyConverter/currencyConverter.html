@@ -1,0 +1,45 @@
+<template>
+    <div class="app">
+        <div class="container">
+            <div class="slds-card card">
+                <h1>Currency Converter</h1>
+                <img src={logo} alt="logo">
+                <lightning-input name="amount" class="input" type="number" label="Title" placeholder="Amount"
+                    variant="label-hidden" onchange={handleChange}></lightning-input>
+                <div class="slds-grid slds-gutters slds-wrap base">
+                    <div class="slds-col slds-col slds-size_4-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox name="countryFrom" 
+                             label="from"
+                             placeholder="currency" 
+                             value={countryFrom} 
+                             variant="label-hidden" 
+                             options={options}
+                             onchange={handleChange}>
+                        </lightning-combobox>
+                    </div>
+                    <div class="slds-col slds-col slds-size_4-of-12 slds-large-size_4-of-12">
+                        <lightning-icon class="icon" 
+                             icon-name='utility:change_record_type'
+                             alternative-text='change_record_type' 
+                             size='medium'
+                             title='change_record_type'>
+                        </lightning-icon>
+                    </div>
+                    <div class="slds-col slds-col slds-size_4-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox name="countryTo" 
+                             label="to" 
+                             placeholder="currency" 
+                             value={countryTo}
+                             variant="label-hidden" 
+                             options={options} 
+                             onchange={handleChange}>
+                        </lightning-combobox>
+                    </div>
+                </div>
+                <template if:true={result}><div class="re1" >{amount}  {countryFrom} = <span class="re">{result}  {countryTo}</span></div></template>
+                <template if:true={error}><div class="err">{error}</div></template>
+                <button onclick={submithandler} class="slds-button slds-button_neutral slds-button_stretch bu">Convert</button>
+            </div>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Edit Record With Custom Layout">
+        <lightning-record-edit-form       
+        object-api-name={objectApiName}
+        
+        >
+       
+         <lightning-messages></lightning-messages>
+            <div class="slds-grid slds-wrap slds-p-around_small">
+                <div class="slds-col slds-size_2-of-6">
+                    <lightning-input-field field-name="CaseNumber"></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_2-of-6">
+                    <lightning-input-field field-name="Status"></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_2-of-6">
+                    <lightning-input-field field-name="Priority"></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_2-of-6">
+                    <lightning-input-field field-name="SLAViolation__c" ></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_2-of-6">
+                    <lightning-input-field field-name="Type"></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_2-of-6">
+                    <lightning-input-field field-name="Reason"></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_6-of-6">
+                    <lightning-input-field field-name="Subject" required></lightning-input-field>
+                </div>
+
+                <lightning-button  label="Reset" type="reset" variant="neutral"> </lightning-button>
+                <lightning-button class="slds-align_absolute-center" label="Submit" type="submit" variant="brand"></lightning-button>
+            </div>
+        </lightning-record-edit-form>
+    </lightning-card>
+</template>

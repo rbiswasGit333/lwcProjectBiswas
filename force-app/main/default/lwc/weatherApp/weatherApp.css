@@ -1,0 +1,121 @@
+.weather_app {
+    background-image: url(/sfsites/c/resource/weatherBack);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    margin: auto;
+
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 400;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-bottom: 2px solid #ccc;
+    color: dimgrey;
+}
+
+.card {
+    border-radius: 10px;
+    background: white;
+    text-align: center;
+    min-width: 375px;
+    max-width: 400px;
+}
+
+input {
+    margin: 10px;
+    border-radius: 10px;
+    height: 50px;
+    border: 2px solid #ccc;
+    width: 70%;
+    outline: none;
+    text-align: center;
+}
+
+button {
+    margin: 10px;
+    border-radius: 10px;
+    border: 2px;
+    width: 70%;
+    background: #f56f59;
+    color: white;
+}
+
+.in {
+    padding-top: 20px;
+}
+
+.bu {
+    padding-bottom: 40px;
+}
+
+.degree {
+    padding-top: 30px;
+    line-height: normal;
+    font-weight: 500;
+    font-size: 50px;
+    color: #514949;
+}
+
+.des {
+    color: dimgrey;
+    font-size: 25px;
+    padding-top: 15px;
+}
+
+.place {
+    color: dimgrey;
+    font-size: 25px;
+    padding-bottom: 10px;
+    
+    padding-top: 5px;
+}
+
+.footer {
+    color: dimgrey;
+    border-top: 2px solid #ccc;
+    display: flex;
+    justify-content: space-around;
+}
+.feels{
+    border-right: 2px solid #ccc;
+    width: 100%;
+    padding: 15px;
+    padding-bottom: 15px;
+}
+.humidity{
+    width: 100%;
+padding: 15px;
+padding-bottom: 15px;
+}
+.border{
+   
+    padding-top: 20px;
+   
+}
+.weatherImg{
+    max-width: 125px;
+}
+.loading{
+    border-radius: 7px;
+    margin: 10px;
+    color: #045a04;
+    background: #c4e8c4;
+    padding: 6px;
+}
+.errormasg{
+    border-radius: 7px;
+    margin: 10px;
+    color: #860707;
+    background: #f5baba;
+    padding: 6px;
+}
+.arrow{
+    padding-bottom: 5px;
+    width:27px;
+    cursor: pointer;
+}

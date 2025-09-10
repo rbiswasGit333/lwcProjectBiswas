@@ -1,0 +1,69 @@
+<template>
+    <div>
+        <div class="weather_app">
+            <div class="card">
+
+                <h1> <template lwc:if={response}><img class="slds-m-right_medium arrow " src={arrowBackIcon}
+                            alt="arrowBackIcon" onclick={handleback}> </template>
+
+                    Weather Report</h1>
+
+
+                <template lwc:if={loadingtext}>
+                    <div class={class1}>
+                        <p>{loadingtext}</p>
+                    </div>
+                </template>
+                <template if:false={response}>
+
+                    <form action="">
+                        <div class="in">
+                            <input type="text" onchange={handleonchange} value={cityName} placeholder="Enter City Name" required>
+                        </div>
+                        <div class="bu">
+                            <button type="submit" onclick={getWeatherInfo}>Search</button>
+                        </div>
+                    </form>
+                </template>
+                <template lwc:if={response}>
+                    <section>
+                        <div class="slds-p-top_large">
+                            <img src={icon} alt="" class="weatherImg">
+                        </div>
+                        <div class="degree">
+                            {response.temp}°C
+                        </div>
+                        <div class="des">
+                            {response.description}
+                        </div>
+                        <div class="place">
+
+                            <span><img style="padding-bottom: 5px;" src={mapIcon} alt="mapIcon"></span>
+                            <span> &nbsp;{response.countryname},</span><span>&nbsp; {response.countrycode}</span>
+                        </div>
+
+                        <div class="border">
+                            <div class="footer">
+
+
+                                <div class="feels">
+                                    <div> <img src={thermometerIcon} alt="thermometerIcon"></div>
+                                    <div>{response.feels_like}°C</div>
+                                    <div>feels like</div>
+                                </div>
+                                <div class="humidity">
+                                    <div><img src={dropletIcon} alt="dropletIcon"></div>
+                                    <div>{response.humidity}%</div>
+                                    <div>Humidity</div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </section>
+                </template>
+            </div>
+
+        </div>
+    </div>
+</template>

@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Default Events Working">
+        <div class="slds-p-around_medium">
+            <lightning-record-edit-form
+              density="compact"
+              object-api-name={objectApiName}
+              onsubmit={handleSubmit}
+              onsuccess={handleSuccess}
+              onerror={handleError}
+              onload={handleLoad}
+              
+            >
+              <lightning-input-field field-name="Subject"></lightning-input-field>
+               <lightning-input-field field-name="Priority"></lightning-input-field> 
+              <lightning-input-field field-name="Status"></lightning-input-field>
+
+              <lightning-button type="submit" label="Creat Case" variant="brand"></lightning-button> 
+             <span class="slds-p-left_medium"> <lightning-button type="reset" label="Reset" variant="brand"></lightning-button></span>
+            </lightning-record-edit-form>
+        </div>
+    </lightning-card>
+</template>

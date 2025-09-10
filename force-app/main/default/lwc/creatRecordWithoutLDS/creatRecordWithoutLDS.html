@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title="Creat Record Without USing LDS ">
+        <div class="slds-p-around_small">
+            Case Record Type Id :  { caseRecordTypeId}
+        </div>
+       
+        <div class="slds-grid slds-wrap slds-gutters_xx-small slds-p-around_small">
+
+            <div class="slds-col slds-size_2-of-4 ">
+                <lightning-input type="text" value={Subject} label="Subject" onchange={handleSubject} placeholder="Enter Subject Here"></lightning-input>   
+            </div>
+            <div class="slds-col slds-size_2-of-4">
+                <lightning-combobox
+                name="status"
+                label="Status"
+                value={Status}
+                placeholder="Select Status"
+                options={StatusOptions}
+                onchange={handleStatus} ></lightning-combobox>    
+            </div>
+            <div class="slds-col slds-size_2-of-4">
+                <lightning-combobox
+                name="Origin"
+                label="Origin"
+                value='raja'
+                placeholder="Select Origin"
+                options={OriginOptions}
+                onchange={handleOrigin} ></lightning-combobox>
+            </div>
+            <div class="slds-col slds-size_2-of-4">
+                <lightning-combobox
+                name="Priority"
+                label="Priority"
+                value={Priority}
+                placeholder="Select Priority"
+                options={priorityOptions}
+                onchange={handlePriority} ></lightning-combobox>
+            </div>
+        </div>
+            <div>
+                <lightning-button class="slds-p-around_small" label="Submit" onclick={handleSubmit} variant="brand" ></lightning-button>
+            </div>
+        </lightning-card>
+    </template>

@@ -1,0 +1,106 @@
+.box {
+
+
+    padding: 20px;
+    border-radius: 10px; 
+        background: linear-gradient(to top, #13a3cf, #ffff1c);
+    text-align: center;
+    min-width: 375px;
+    max-width: 450px;
+}
+
+h1 {
+    font-size: large;
+    font-weight: bold;
+    background-color: #f08d5a;
+    border-radius: 10px;
+}
+
+.app {
+     background-image: url(/sfsites/c/resource/fruit);
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+   
+}
+
+input {
+    color: black;
+}
+
+.wraper {
+    text-align: left;
+    margin-bottom: 100px;
+}
+
+p {
+    padding: 5px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+p.a {
+    background-color: gold;
+}
+
+p.b {
+    background-color: green;
+    color: white;
+}
+
+p.c {
+    background-color: #f08d5a;
+}
+
+p.d {
+    background-color: #bc2b2b;
+    color: white;
+}
+
+.e {
+    text-align: right;
+
+}
+
+.button {
+    background-color: #f08d5a;
+    border-radius: 10px;
+    color: black;
+}
+
+label {
+    color: purple;
+}
+
+.under {
+    padding: 5px;
+    margin: 5px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+.healthy {
+    padding: 5px;
+    margin: 5px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
+
+.over {
+    padding: 5px;
+    margin: 5px;
+    border-radius: 10px;
+    background-color: #f08d5a;
+}
+
+.obes {
+    padding: 5px;
+    margin: 5px;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+}

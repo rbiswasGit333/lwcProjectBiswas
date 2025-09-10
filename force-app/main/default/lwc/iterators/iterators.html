@@ -1,0 +1,48 @@
+<template>
+    <lightning-card>
+        <p style="padding:15px"><b>Table using ( for:each for:item directive ) of for loop iterator </b></p>
+        <table class="slds-table slds-table_bordered" >
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>City</th>
+                    <th>Degisnation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={position} for:item="p">
+                    <tr key={p.x}>
+                        <td>{p.name}</td>
+                        <td>{p.age}</td>
+                        <td>{p.city}</td>
+                        <td>{p.degisnation}</td>
+                    </tr>
+                </template>
+            </tbody>
+        </table><br><br>
+        <p style="padding:15px;"> <b>Table using (iterator Directive) of iterator loop </b></p>
+
+        <table class="slds-table slds-table_bordered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>City</th>
+                    <th>Degisnation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template iterator:p={position}>
+                    <tr key={p.x}>
+                        <td>{p.value.name}</td>
+                        <td>{p.value.Age}</td>
+                        <td>{p.value.city}</td>
+                        <td>{p.value.degisnation}</td>
+                    </tr>
+
+                </template>
+            </tbody>
+        </table>
+    </lightning-card>
+</template>

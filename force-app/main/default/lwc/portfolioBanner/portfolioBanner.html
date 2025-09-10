@@ -1,0 +1,50 @@
+<template>
+    <div class="banner">
+        <div >
+           <img src={pro_pic} alt="pro_pic" class="pic">
+        </div  >
+        <div class="name">
+            Raja Biswas
+        </div>
+        <div class="designation">
+            Salesforce Developer
+        </div>
+        <div class="location">
+            delhi,India
+            
+        </div>
+        <div >
+            <template lwc:if={linkedinUrl}>
+                <a href={linkedinUrl}  target="_blank">
+                <img src={LINKEDIN} alt="" class="social">
+                </a>
+            </template>
+            <template lwc:if={gitHubUrl}>
+                <a href={gitHubUrl} target="_blank">
+                <img src={GITHUB} alt="" class="social">
+            </a>
+            </template>
+            <template lwc:if={trailheadUrl}>
+                <a onclick={trailheadUrl1} >
+                <img src={TRAILHEAD} alt="" class="social1">
+            </a>
+            </template>
+            <template lwc:if={youtubeUrl}>
+                <a href={youtubeUrl}  target="_blank">
+                <img src={YOUTUBE} alt="" class="social">
+                </a>
+            </template>
+            <template lwc:if={twitterUrl}>
+                <a href={twitterUrl}  target="_blank">
+                <img src={TWITTER} alt="" class="social">
+                </a>
+            </template>
+            <template lwc:if={bloggerUrl}>
+                <a href={bloggerUrl}  target="_blank">
+                <img src={BLOGGER} alt="" class="social">
+                </a>
+            </template>           
+        </div>
+
+    </div>
+</template>

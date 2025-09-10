@@ -1,0 +1,48 @@
+<template>
+    <lightning-card title="Integration_Indian_Postal_Code" >
+        <lightning-input class="slds-p-around_small" type="string" label="Enter Pincode" value={code} onchange={getCode} placeholder="Enter here--" required></lightning-input>
+     <lightning-button class="slds-p-around_small" onclick={handleonclick} label="show"></lightning-button>
+<div class="slds-p-around_medium">
+    <!-- <lightning-datatable -->
+                <!-- key-field="Name1S" -->
+                <!-- data={postalList} -->
+                <!-- columns={columns} -->
+                <!-- hide-checkbox-column -->
+            <!-- ></lightning-datatable> -->
+             <table class="slds-table slds-table_bordered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Description</th>
+                    <th>BranchType</th>
+                    <th>DeliveryStatus</th>
+                    <th>Circle</th>
+                    <th>District</th>
+                    <th>Division</th>
+                    <th>Region</th>
+                    <th>State</th>
+                    <th>Country</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template iterator:p={postalList}>
+                    <tr key={p.Name}>
+                        <td>{p.value.Name}</td>
+                        <td>{p.value.Description}</td>
+                        <td>{p.value.BranchType}</td>
+                        <td>{p.value.DeliveryStatus}</td>
+                        <td>{p.value.Circle}</td>
+                        <td>{p.value.District}</td>
+                        <td>{p.value.Division}</td>
+                        <td>{p.value.Region}</td>
+                        <td>{p.value.State}</td>
+                        <td>{p.value.Country}</td>
+                        
+                    </tr>
+
+                </template>
+            </tbody>
+        </table>
+        </div>
+    </lightning-card>   
+</template>
