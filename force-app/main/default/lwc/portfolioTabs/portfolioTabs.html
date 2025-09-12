@@ -48,7 +48,10 @@
             </lightning-tab>
 
             <lightning-tab class="tabDesign" label="Skills">
+
+
                 <div>
+
                     <h2>Technical Skills</h2>
                     <lightning-badge class="badge" label="HTML"></lightning-badge>
                     <lightning-badge class="badge" label="CSS"></lightning-badge>
@@ -71,10 +74,12 @@
                     <h2>Soft Skills</h2>
                     <lightning-badge class="badge" label="Problem Solving"></lightning-badge>
                 </div>
+
+
             </lightning-tab>
 
             <lightning-tab class="tabDesign" label="Education">
-                    <c-portfolio-education></c-portfolio-education>
+                <c-portfolio-education></c-portfolio-education>
             </lightning-tab>
 
             <lightning-tab class="tabDesign" label="Other">
@@ -86,9 +91,10 @@
 
 
 
+
     <div class="mobile">
         <lightning-accordion allow-multiple-sections-open>
-        <lightning-accordion-section name="Summary" label="Summary">
+            <lightning-accordion-section name="Summary" label="Summary">
                 <div class="content">
 
                     <p> I am <b>Raja Biswas</b>, a Salesforce Developer with a background in <b>Physics (B.Sc. and
@@ -109,13 +115,13 @@
                             from
                             real projects,
                             and grow as a developer.</b> </p>
-                </div>        
-        </lightning-accordion-section>
+                </div>
+            </lightning-accordion-section>
 
-        <lightning-accordion-section name="Personal Projects" label="Personal Projects">
-             <c-portfolio-projects></c-portfolio-projects>
-        </lightning-accordion-section>
-        <lightning-accordion-section name="Work Experience" label="Work Experience">
+            <lightning-accordion-section name="Personal Projects" label="Personal Projects">
+                <c-portfolio-projects></c-portfolio-projects>
+            </lightning-accordion-section>
+            <lightning-accordion-section name="Work Experience" label="Work Experience">
                 <div class="content">
 
                     <p>Salesforce Developer (Project Experience)</p> <br>
@@ -131,8 +137,8 @@
                         <li>Strengthened skills in <b>SOQL, SOSL,</b> and Salesforce data model design.</li>
                     </ul>
                 </div>
-        </lightning-accordion-section>
-        <lightning-accordion-section name="Skills" label="Skills">
+            </lightning-accordion-section>
+            <lightning-accordion-section class="head" name="Skills" label="Skills">
                 <div>
                     <h2>Technical Skills</h2>
                     <lightning-badge class="badge" label="HTML"></lightning-badge>
@@ -156,13 +162,13 @@
                     <h2>Soft Skills</h2>
                     <lightning-badge class="badge" label="Problem Solving"></lightning-badge>
                 </div>
-        </lightning-accordion-section>
-        <lightning-accordion-section name="Education" label="Education">
-                    <c-portfolio-education></c-portfolio-education>
-        </lightning-accordion-section>
-        <lightning-accordion-section name="Other" label="Other">
+            </lightning-accordion-section>
+            <lightning-accordion-section name="Education" label="Education">
+                <c-portfolio-education></c-portfolio-education>
+            </lightning-accordion-section>
+            <lightning-accordion-section name="Other" label="Other">
                 <c-portfolio-superbages></c-portfolio-superbages>
-        </lightning-accordion-section>                
-    </lightning-accordion>
+            </lightning-accordion-section>
+        </lightning-accordion>
     </div>
 </template>
